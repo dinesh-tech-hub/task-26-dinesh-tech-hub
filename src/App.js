@@ -195,19 +195,41 @@
 //===================
 //3rd program
 
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Home from './Module2/Three/Home'
-import Student from './Module2/Three/Student'
+// import { BrowserRouter, Routes, Route } from "react-router-dom";
+// import Home from './Module2/Three/Home'
+// import Student from './Module2/Three/Student'
+
+// function App() {
+//   return (
+//     <BrowserRouter>
+//       <Routes>
+//         <Route path="/" element={<Home />} />
+//         <Route path="/student/:id" element={<Student />} />
+//       </Routes>
+//     </BrowserRouter>
+//   );
+// }
+
+// export default App;
+
+
+
+
+//===========================
+//5th program
+
+
+import React from 'react';
+import Product from './Module2/Five/Product'
 
 function App() {
-  return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/student/:id" element={<Student />} />
-      </Routes>
-    </BrowserRouter>
-  );
+
+    return (
+        <>
+            <Product />
+        </>
+    );
+
 }
 
 export default App;
